@@ -54,6 +54,7 @@ tree.get("/", (req) => json(req.getCookies())); // but this method will be untyp
 | {@link static `static`}     | `serveStatic(dir)` handler, and `staticFiles()`                                                                                             |
 | {@link validate `validate`} | `req.getQuery(schema)` and `req.getParams(schema)`, any Standard Schema library works, zod is used as an example (and my personal favorite) |
 | {@link ip `ip`}             | `req.getIp()` to get client ips behind reverse proxies or tunnels                                                                           |
+| {@link svelte `svelte`}     | `req.render(Component, {...props})` to render svelte components with hydration support                                                      |
 
 > [!NOTE]
 > json body validation (`req.getJSON({ schema })`) is built in and does not need an extension
@@ -175,5 +176,6 @@ import * as staticServing from "../../ext/static/src/index.js";
 export { staticServing as static };
 export * as validate from "../../ext/validate/src/index.js";
 export * as ip from "../../ext/ip/src/index.js";
+export * as svelte from "../../ext/svelte/src/index.js";
 export * as create from "../../pkg/src/extension.js";
 export * as headers from "../../pkg/src/headers.js";

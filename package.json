@@ -8,11 +8,11 @@
   "scripts": {
     "build": "npm run build --workspaces --if-present && tsc",
     "lint": "eslint src --ext .ts",
-    "test": "node dist/test.js",
     "ex": "node dist/example.js",
     "docs:dev": "pnpm run docs:serve & pnpm run docs:watch",
     "docs:watch": "cd docs && pnpm run gen --watch",
-    "docs:serve": "cd docs && pnpm run start"
+    "docs:serve": "cd docs && pnpm run start",
+    "playground": "npm run dev -w playground"
   },
   "dependencies": {
     "httptree": "file:./pkg"
@@ -21,6 +21,7 @@
   "private": true,
   "workspaces": [
     "pkg",
-    "ext/*"
+    "ext/*",
+    "playground"
   ]
 }

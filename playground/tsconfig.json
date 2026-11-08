@@ -1,0 +1,13 @@
+{
+  "extends": "../ext/tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "types": ["node", "svelte"],
+    "paths": {
+      "@tally.paws/httptree": ["../pkg/src/index.ts"],
+      "@tally.paws/httptree-ext-*": ["../ext/*/src/index.ts"]
+    }
+  },
+  "include": ["**/*.ts"]
+}

@@ -1920,4 +1920,3 @@ export function root(
 
   return tree;
 }
-}
