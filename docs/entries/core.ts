@@ -55,5 +55,4 @@ export {
   type StandardIssue,
   type InferOutput,
   type Flat,
-  sex
 } from "../../pkg/src/index.js";
